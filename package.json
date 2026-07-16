@@ -1,0 +1,16 @@
+{
+  "name": "webhook-replay-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A dependency-free webhook receiver with HMAC verification and retry handling",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
+
